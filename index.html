@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Support Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <aside class="sidebar">
+    <h2>SupportDesk</h2>
+    <p>Manage Tickets Easily</p>
+  </aside>
+
+  <main class="main-content">
+
+    <div class="top-header">
+      <h1>Dashboard</h1>
+      <button class="logout">Logout</button>
+    </div>
+
+    <div class="card form-card">
+      <h3>Create Ticket</h3>
+
+      <input id="titleInput" placeholder="Subject">
+      <textarea id="descInput" placeholder="Description"></textarea>
+
+      <select id="priorityInput">
+        <option value="">Select Priority</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <p id="errorText"></p>
+
+      <button onclick="createTicket()">Submit Ticket</button>
+    </div>
+
+    <div class="card table-card">
+      <h3>Tickets</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Priority</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="ticketList"></tbody>
+      </table>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
